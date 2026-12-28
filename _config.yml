@@ -4,3 +4,11 @@ highlighter: rouge
 baseurl: ""
 permalink: pretty
 excerpt_strip_p_tag: true
+
+# Jekyll drops any path starting with "_" or "." unless explicitly included.
+# The Next.js static export in /qrcreator needs its _next asset tree (and the
+# __next/_not-found route files) served as-is.
+include:
+  - "_next"
+  - "__next*"
+  - "_not-found*"
